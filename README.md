@@ -1,5 +1,5 @@
 # Ex.No:1a  			Study of Socket Programming
-## Name: Dinesh D       Register Number:21225040079
+## Name: Dinesh D                   Register Number:21225040079
 ## Aim: 
 To perform a study on Socket Programming
 ## Introduction:
@@ -111,8 +111,10 @@ print("Server says:", data)
 client_socket.close()
 ```
 ##Output:
+
 server.py
 <img width="750" height="146" alt="Screenshot 2026-10-27 084853" src="https://github.com/user-attachments/assets/234940c9-be27-4776-a67e-b6539142d789" />
+
 client.py
 <img width="742" height="93" alt="Screenshot 2026-10-27 084907" src="https://github.com/user-attachments/assets/ff9b473d-aec9-4c46-befa-85372e6a754b" />
 
